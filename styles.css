@@ -1,0 +1,92 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#black-box{
+    background-color: #1C1C1C;
+    width: 1253px;
+    height: 678px;
+    padding-top: 62px;
+    padding-left: 60px;
+}
+#passWord-gen{
+    width: 550px;
+    height: 550px;
+    background-color: #1F2937;
+    padding-top: 50px;
+    padding-left: 80px;
+}
+
+#heading{
+    width: 354px;
+    height: 100px;
+    font-size: 40px;
+    max-height:100px;
+    margin:62px 91px 77px -20px
+    
+}
+
+p{
+    margin-bottom: 2px;
+    margin-top: 2px;
+}
+
+#white{
+    color: white;
+}
+#green{
+    color:#4ADF86 ;
+}
+
+#desp{
+    font-size: 20px;
+    width: 372px;
+    height: 28px;
+    color: white;
+}
+
+#btn{
+    
+    margin-left: -22px;
+    padding: 10px 9px;
+    border-radius: 5px;
+    border: none;
+    background-color: #10B981;
+    color: white;
+    font-weight: bold;
+}
+
+#line{
+     width: 500px;
+    margin: 75px 0 8px -21px;
+    border: 1px solid #10B981;
+}
+
+#generator1{
+    width: 211px;
+    height: 32px;
+     margin-top: 40px;
+    margin-left: -23px;
+    margin-right: 60px;
+    border-radius: 4px;
+    background-color: #273549;
+    border: none;
+    color: #10B981;
+    font-weight: bold;
+    padding-left: 2px;
+}
+
+#generator2{
+    width: 211px;
+    height: 32px;
+     margin-top: 40px;
+    margin-left: -23px;
+    margin-right: 60px;
+    border-radius: 4px;
+    background-color: #273549;
+    border: none;
+    color: #10B981;
+    font-weight: bold;
+}
